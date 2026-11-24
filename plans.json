@@ -1,0 +1,2734 @@
+{
+  "version": 4,
+  "updatedAt": "2026-11-23",
+  "freeLimit": 3,
+  "services": [
+    {
+      "name": "Netflix",
+      "template": "Netflix",
+      "category": "video",
+      "url": "https://help.netflix.com/zh-tw/node/24926/tw",
+      "keywords": [
+        "netflix"
+      ],
+      "plans": [
+        {
+          "name": "基本",
+          "aliases": [
+            "basic",
+            "nt$290/月",
+            "基本",
+            "基本月繳"
+          ],
+          "price": 290,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "標準",
+          "aliases": [
+            "nt$380/月",
+            "standard",
+            "標準",
+            "標準月繳"
+          ],
+          "price": 380,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$460/月",
+            "premium",
+            "高級",
+            "高級月繳"
+          ],
+          "price": 460,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Disney+",
+      "template": "Disney+",
+      "category": "video",
+      "url": "https://help.disneyplus.com/zh-TW/article/disneyplus-price",
+      "keywords": [
+        "disney plus",
+        "disney+"
+      ],
+      "plans": [
+        {
+          "name": "標準",
+          "aliases": [
+            "nt$285/月",
+            "官網標準月繳",
+            "標準",
+            "標準nt$285",
+            "標準月繳",
+            "標準月繳官網"
+          ],
+          "price": 285,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$335/月",
+            "官網高級月繳",
+            "高級",
+            "高級nt$335",
+            "高級月繳",
+            "高級月繳官網"
+          ],
+          "price": 335,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "標準",
+          "aliases": [
+            "nt$2790/年",
+            "官網標準年繳",
+            "標準",
+            "標準nt$2790",
+            "標準年繳",
+            "標準年繳官網"
+          ],
+          "price": 2790,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$3280/年",
+            "官網高級年繳",
+            "高級",
+            "高級nt$3280",
+            "高級年繳",
+            "高級年繳官網"
+          ],
+          "price": 3280,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Premium",
+      "template": "YouTube Premium",
+      "category": "video",
+      "url": "https://www.youtube.com/premium",
+      "keywords": [
+        "youtube premium",
+        "youtube 付費會員"
+      ],
+      "plans": [
+        {
+          "name": "Lite 個人",
+          "aliases": [
+            "lite個人",
+            "nt$119/月",
+            "premiumlite個人",
+            "premiumlite個人nt$119",
+            "premiumlite個人月繳",
+            "premiumlite個人月繳官網",
+            "官網premiumlite個人月繳"
+          ],
+          "price": 119,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "學生",
+          "aliases": [
+            "nt$119/月",
+            "學生",
+            "學生nt$119",
+            "學生月繳",
+            "學生月繳官網",
+            "官網學生月繳"
+          ],
+          "price": 119,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$199/月",
+            "個人",
+            "個人nt$199",
+            "個人月繳",
+            "個人月繳官網",
+            "官網個人月繳"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "雙人",
+          "aliases": [
+            "nt$299/月",
+            "官網雙人月繳",
+            "雙人",
+            "雙人nt$299",
+            "雙人月繳",
+            "雙人月繳官網"
+          ],
+          "price": 299,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭",
+          "aliases": [
+            "nt$479/月",
+            "官網家庭月繳",
+            "家庭",
+            "家庭nt$479",
+            "家庭月繳",
+            "家庭月繳官網"
+          ],
+          "price": 479,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人（App Store）",
+          "aliases": [
+            "appstore個人月繳",
+            "nt$260/月",
+            "個人nt$260",
+            "個人月繳appstore"
+          ],
+          "price": 260,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "雙人（App Store）",
+          "aliases": [
+            "appstore雙人月繳",
+            "nt$390/月",
+            "雙人nt$390",
+            "雙人月繳appstore"
+          ],
+          "price": 390,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭（App Store）",
+          "aliases": [
+            "appstore家庭月繳",
+            "nt$630/月",
+            "家庭nt$630",
+            "家庭月繳appstore"
+          ],
+          "price": 630,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "friDay影音",
+      "template": "friDay影音",
+      "category": "video",
+      "url": "https://video.friday.tw/packages",
+      "keywords": [
+        "friday 影音",
+        "friday影音",
+        "遠傳影音"
+      ],
+      "plans": [
+        {
+          "name": "影劇暢看",
+          "aliases": [
+            "nt$199/月",
+            "官網影劇暢看月繳",
+            "影劇暢看",
+            "影劇暢看nt$199",
+            "影劇暢看月繳",
+            "影劇暢看月繳官網"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "單片自由選",
+          "aliases": [
+            "nt$250/月",
+            "單片自由選",
+            "單片自由選nt$250",
+            "單片自由選月繳",
+            "單片自由選月繳官網",
+            "官網單片自由選月繳"
+          ],
+          "price": 250,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "影劇暢看（App Store）",
+          "aliases": [
+            "appstore影劇館月租無限看月繳",
+            "nt$240/月",
+            "影劇館月租無限看nt$240",
+            "影劇館月租無限看月繳appstore"
+          ],
+          "price": 240,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "myVideo",
+      "template": "myVideo",
+      "category": "video",
+      "url": "https://www.myvideo.net.tw/event/member/",
+      "keywords": [
+        "myvideo"
+      ],
+      "plans": [
+        {
+          "name": "TV",
+          "aliases": [
+            "myvideotv月訂",
+            "myvideotv月訂nt$128",
+            "myvideotv月訂月繳",
+            "myvideotv月訂月繳官網",
+            "myvideotv月訂（30天）",
+            "nt$128/月",
+            "tv",
+            "官網myvideotv月訂月繳"
+          ],
+          "price": 128,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "豪華",
+          "aliases": [
+            "nt$250/月",
+            "官網豪華月租月繳",
+            "豪華",
+            "豪華月租",
+            "豪華月租nt$250",
+            "豪華月租月繳",
+            "豪華月租月繳官網",
+            "豪華月租（30天）"
+          ],
+          "price": 250,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "TV",
+          "aliases": [
+            "myvideotv季訂",
+            "myvideotv季訂nt$360",
+            "myvideotv季訂季繳",
+            "myvideotv季訂季繳官網",
+            "myvideotv季訂（90天）",
+            "nt$360/季",
+            "tv",
+            "官網myvideotv季訂季繳"
+          ],
+          "price": 360,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "豪華",
+          "aliases": [
+            "nt$550/季",
+            "官網豪華季訂季繳",
+            "豪華",
+            "豪華季訂",
+            "豪華季訂nt$550",
+            "豪華季訂季繳",
+            "豪華季訂季繳官網",
+            "豪華季訂（90天）"
+          ],
+          "price": 550,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "TV",
+          "aliases": [
+            "myvideotv年訂",
+            "myvideotv年訂nt$1320",
+            "myvideotv年訂年繳",
+            "myvideotv年訂年繳官網",
+            "myvideotv年訂（365天）",
+            "nt$1320/年",
+            "tv",
+            "官網myvideotv年訂年繳"
+          ],
+          "price": 1320,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "返利黑卡",
+          "aliases": [
+            "nt$1780/年",
+            "官網返利黑卡年繳",
+            "返利黑卡",
+            "返利黑卡nt$1780",
+            "返利黑卡年繳",
+            "返利黑卡年繳官網",
+            "返利黑卡（365天）"
+          ],
+          "price": 1780,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "TV（App Store）",
+          "aliases": [
+            "appstoremyvideotv月訂月繳",
+            "myvideotv月訂nt$130",
+            "myvideotv月訂月繳appstore",
+            "nt$130/月"
+          ],
+          "price": 130,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "豪華（App Store）",
+          "aliases": [
+            "appstore豪華年訂年繳",
+            "nt$1790/年",
+            "豪華年訂nt$1790",
+            "豪華年訂年繳appstore"
+          ],
+          "price": 1790,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "CATCHPLAY+",
+      "template": "CATCHPLAY+",
+      "category": "video",
+      "url": "https://support-tw.catchplay.com/zh-TW/support/solutions/articles/67000675348-%E6%88%91%E5%8F%AF%E4%BB%A5%E8%AE%8A%E6%9B%B4%E6%88%96%E5%8D%87%E7%B4%9A%E9%80%B2%E8%A1%8C%E4%B8%AD%E7%9A%84%E6%96%B9%E6%A1%88%E5%97%8E-",
+      "keywords": [
+        "catchplay",
+        "catchplay+"
+      ],
+      "plans": [
+        {
+          "name": "頻道限定",
+          "aliases": [
+            "nt$120/月",
+            "官網頻道限定月繳",
+            "頻道限定",
+            "頻道限定nt$120",
+            "頻道限定月繳",
+            "頻道限定月繳官網"
+          ],
+          "price": 120,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "標準",
+          "aliases": [
+            "nt$250/月",
+            "官網標準訂閱月繳",
+            "標準",
+            "標準訂閱",
+            "標準訂閱nt$250",
+            "標準訂閱月繳",
+            "標準訂閱月繳官網"
+          ],
+          "price": 250,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "超值",
+          "aliases": [
+            "nt$350/月",
+            "官網超值共享月繳",
+            "超值",
+            "超值共享",
+            "超值共享nt$350",
+            "超值共享月繳",
+            "超值共享月繳官網"
+          ],
+          "price": 350,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "標準（App Store）",
+          "aliases": [
+            "appstore標準訂閱月繳",
+            "nt$270/月",
+            "標準訂閱nt$270",
+            "標準訂閱月繳appstore"
+          ],
+          "price": 270,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "超值（App Store）",
+          "aliases": [
+            "appstore超值訂閱月付月繳",
+            "nt$370/月",
+            "超值訂閱月付nt$370",
+            "超值訂閱月付月繳appstore"
+          ],
+          "price": 370,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Hami Video",
+      "template": "Hami Video",
+      "category": "video",
+      "url": "https://hamivideo.hinet.net/qa.do?fid=7-1",
+      "keywords": [
+        "hami video",
+        "hamivideo"
+      ],
+      "plans": [
+        {
+          "name": "影劇館+",
+          "aliases": [
+            "中華電信影劇館⁺月繳",
+            "影劇館+",
+            "影劇館⁺",
+            "影劇館⁺月繳",
+            "影劇館⁺月繳中華電信"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "電視運動館",
+          "aliases": [
+            "nt$399/季",
+            "官網電視運動館季繳",
+            "電視運動館",
+            "電視運動館nt$399",
+            "電視運動館季繳",
+            "電視運動館季繳官網",
+            "電視運動館（90天自動續租優惠）"
+          ],
+          "price": 399,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        }
+      ]
+    },
+    {
+      "name": "LINE TV",
+      "template": "LINE TV",
+      "category": "video",
+      "url": "https://help.linetv.tw/hc/zh-tw/articles/48924266720025-VIP-%E6%9C%83%E5%93%A1%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F",
+      "keywords": [
+        "line tv",
+        "linetv"
+      ],
+      "plans": [
+        {
+          "name": "單人",
+          "aliases": [
+            "nt$240/月",
+            "單人",
+            "單人nt$240",
+            "單人月繳",
+            "單人月繳官網",
+            "官網單人月繳"
+          ],
+          "price": 240,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "雙人",
+          "aliases": [
+            "nt$360/月",
+            "官網雙人月繳",
+            "雙人",
+            "雙人nt$360",
+            "雙人月繳",
+            "雙人月繳官網"
+          ],
+          "price": 360,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "四人",
+          "aliases": [
+            "nt$480/月",
+            "四人",
+            "四人nt$480",
+            "四人月繳",
+            "四人月繳官網",
+            "官網四人月繳"
+          ],
+          "price": 480,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "單人",
+          "aliases": [
+            "nt$2400/年",
+            "單人",
+            "單人nt$2400",
+            "單人年繳",
+            "單人年繳官網",
+            "官網單人年繳"
+          ],
+          "price": 2400,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "雙人",
+          "aliases": [
+            "nt$3600/年",
+            "官網雙人年繳",
+            "雙人",
+            "雙人nt$3600",
+            "雙人年繳",
+            "雙人年繳官網"
+          ],
+          "price": 3600,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "四人",
+          "aliases": [
+            "nt$4800/年",
+            "四人",
+            "四人nt$4800",
+            "四人年繳",
+            "四人年繳官網",
+            "官網四人年繳"
+          ],
+          "price": 4800,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "單人（App Store）",
+          "aliases": [
+            "appstore單人月繳",
+            "nt$280/月",
+            "單人nt$280",
+            "單人月繳appstore"
+          ],
+          "price": 280,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "單人（App Store）",
+          "aliases": [
+            "appstore單人年繳",
+            "nt$2800/年",
+            "單人nt$2800",
+            "單人年繳appstore"
+          ],
+          "price": 2800,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "愛奇藝",
+      "template": "愛奇藝",
+      "category": "video",
+      "url": "https://www.iq.com/vip",
+      "keywords": [
+        "iq.com",
+        "iqiyi",
+        "愛奇藝"
+      ],
+      "plans": [
+        {
+          "name": "黃金 VIP",
+          "aliases": [
+            "nt$240/月",
+            "黃金vip",
+            "黃金vip月繳"
+          ],
+          "price": 240,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "鑽石 VIP",
+          "aliases": [
+            "nt$320/月",
+            "鑽石vip",
+            "鑽石vip月繳"
+          ],
+          "price": 320,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "黃金 VIP",
+          "aliases": [
+            "nt$630/季",
+            "黃金vip",
+            "黃金vip季繳"
+          ],
+          "price": 630,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        }
+      ]
+    },
+    {
+      "name": "Apple TV",
+      "template": "Apple TV",
+      "category": "video",
+      "url": "https://www.apple.com/tw/apple-tv/",
+      "keywords": [
+        "apple tv plus",
+        "apple tv 訂閱",
+        "apple tv+",
+        "apple tv訂閱"
+      ],
+      "plans": [
+        {
+          "name": "串流訂閱",
+          "aliases": [
+            "nt$250/月",
+            "串流訂閱",
+            "串流訂閱月繳"
+          ],
+          "price": 250,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Amazon Prime Video",
+      "template": "Amazon Prime Video",
+      "category": "video",
+      "url": "https://www.primevideo.com/offers/nonprimehomepage?language=zh_TW",
+      "keywords": [
+        "amazon prime video",
+        "prime video"
+      ],
+      "plans": [
+        {
+          "name": "Prime Video",
+          "aliases": [
+            "nt$169/月",
+            "primevideo",
+            "primevideo月繳"
+          ],
+          "price": 169,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "HBO Max",
+      "template": "HBO Max",
+      "category": "video",
+      "url": "https://www.hbomax.com/tw/en",
+      "keywords": [
+        "hbo max",
+        "hbomax"
+      ],
+      "plans": [
+        {
+          "name": "標準",
+          "aliases": [
+            "nt$220/月",
+            "標準",
+            "標準月繳"
+          ],
+          "price": 220,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$299/月",
+            "高級",
+            "高級月繳"
+          ],
+          "price": 299,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "標準",
+          "aliases": [
+            "nt$2190/年",
+            "標準",
+            "標準年繳"
+          ],
+          "price": 2190,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$2990/年",
+            "高級",
+            "高級年繳"
+          ],
+          "price": 2990,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Spotify",
+      "template": "Spotify",
+      "category": "music",
+      "url": "https://www.spotify.com/tw/premium/",
+      "keywords": [
+        "spotify"
+      ],
+      "plans": [
+        {
+          "name": "學生",
+          "aliases": [
+            "nt$88/月",
+            "student",
+            "學生",
+            "學生月繳"
+          ],
+          "price": 88,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人",
+          "aliases": [
+            "individual",
+            "nt$168/月",
+            "個人",
+            "個人月繳"
+          ],
+          "price": 168,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "雙人",
+          "aliases": [
+            "duo",
+            "nt$228/月",
+            "雙人",
+            "雙人月繳"
+          ],
+          "price": 228,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭",
+          "aliases": [
+            "family",
+            "nt$298/月",
+            "家庭",
+            "家庭月繳"
+          ],
+          "price": 298,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "KKBOX",
+      "template": "KKBOX",
+      "category": "music",
+      "url": "https://ssl.kkbox.com/tw/billing/index.php",
+      "keywords": [
+        "kkbox"
+      ],
+      "plans": [
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$159/月",
+            "個人",
+            "個人nt$159",
+            "個人月繳",
+            "個人月繳官網",
+            "官網個人月繳"
+          ],
+          "price": 159,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "3 人家庭",
+          "aliases": [
+            "3人家庭",
+            "3人家庭nt$229",
+            "3人家庭月繳",
+            "3人家庭月繳官網",
+            "nt$229/月",
+            "官網3人家庭月繳"
+          ],
+          "price": 229,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "6 人家庭",
+          "aliases": [
+            "6人家庭",
+            "6人家庭nt$260",
+            "6人家庭月繳",
+            "6人家庭月繳官網",
+            "nt$260/月",
+            "官網6人家庭月繳"
+          ],
+          "price": 260,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Apple Music",
+      "template": "Apple Music",
+      "category": "music",
+      "url": "https://www.apple.com/tw/apple-music/",
+      "keywords": [
+        "apple music"
+      ],
+      "plans": [
+        {
+          "name": "學生",
+          "aliases": [
+            "nt$90/月",
+            "學生",
+            "學生月繳"
+          ],
+          "price": 90,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$165/月",
+            "個人",
+            "個人月繳"
+          ],
+          "price": 165,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭",
+          "aliases": [
+            "nt$295/月",
+            "家庭",
+            "家庭月繳"
+          ],
+          "price": 295,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Music",
+      "template": "YouTube Music",
+      "category": "music",
+      "url": "https://www.youtube.com/musicpremium",
+      "keywords": [
+        "music premium",
+        "youtube music"
+      ],
+      "plans": [
+        {
+          "name": "學生",
+          "aliases": [
+            "nt$89/月",
+            "學生",
+            "學生nt$89",
+            "學生月繳",
+            "學生月繳官網",
+            "官網學生月繳"
+          ],
+          "price": 89,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$169/月",
+            "個人",
+            "個人nt$169",
+            "個人月繳",
+            "個人月繳官網",
+            "官網個人月繳"
+          ],
+          "price": 169,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭",
+          "aliases": [
+            "nt$269/月",
+            "官網家庭月繳",
+            "家庭",
+            "家庭nt$269",
+            "家庭月繳",
+            "家庭月繳官網"
+          ],
+          "price": 269,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人（App Store）",
+          "aliases": [
+            "appstore個人月繳",
+            "nt$220/月",
+            "個人nt$220",
+            "個人月繳appstore"
+          ],
+          "price": 220,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭（App Store）",
+          "aliases": [
+            "appstore家庭月繳",
+            "nt$350/月",
+            "家庭nt$350",
+            "家庭月繳appstore"
+          ],
+          "price": 350,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "template": "ChatGPT Plus",
+      "category": "ai",
+      "url": "https://help.openai.com/zh-hant/articles/6950777-what-is-chatgpt-plus",
+      "keywords": [
+        "chatgpt",
+        "openai"
+      ],
+      "plans": [
+        {
+          "name": "Plus",
+          "aliases": [
+            "plus",
+            "plusus$20",
+            "plus月繳",
+            "plus月繳官網",
+            "us$20/月",
+            "官網plus月繳"
+          ],
+          "price": 20,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro 100",
+          "aliases": [
+            "pro",
+            "pro100",
+            "pro100us$100",
+            "pro100月繳",
+            "pro100月繳官網",
+            "us$100/月",
+            "官網pro100月繳"
+          ],
+          "price": 100,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro 200",
+          "aliases": [
+            "pro",
+            "pro200",
+            "pro200us$200",
+            "pro200月繳",
+            "pro200月繳官網",
+            "us$200/月",
+            "官網pro200月繳"
+          ],
+          "price": 200,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro 500",
+          "aliases": [
+            "pro",
+            "pro500",
+            "pro500us$500",
+            "pro500月繳",
+            "pro500月繳官網",
+            "us$500/月",
+            "官網pro500月繳"
+          ],
+          "price": 500,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Go（App Store）",
+          "aliases": [
+            "appstorego月繳",
+            "gont$270",
+            "go月繳appstore",
+            "nt$270/月"
+          ],
+          "price": 270,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro 100（App Store）",
+          "aliases": [
+            "appstorepro100月繳",
+            "nt$3300/月",
+            "pro100nt$3300",
+            "pro100月繳appstore"
+          ],
+          "price": 3300,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro 200（App Store）",
+          "aliases": [
+            "appstorepro200月繳",
+            "nt$6990/月",
+            "pro200nt$6990",
+            "pro200月繳appstore"
+          ],
+          "price": 6990,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro 500（App Store）",
+          "aliases": [
+            "appstorepro500月繳",
+            "nt$16500/月",
+            "pro500nt$16500",
+            "pro500月繳appstore"
+          ],
+          "price": 16500,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "template": "Claude Pro",
+      "category": "ai",
+      "url": "https://claude.com/pricing",
+      "keywords": [
+        "anthropic",
+        "claude"
+      ],
+      "plans": [
+        {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "prous$20",
+            "pro月繳",
+            "pro月繳官網",
+            "us$20/月",
+            "官網pro月繳"
+          ],
+          "price": 20,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Max 5 倍",
+          "aliases": [
+            "5x",
+            "5倍",
+            "max",
+            "max5倍",
+            "maxus$100",
+            "max月繳",
+            "max月繳官網",
+            "max（5倍）",
+            "us$100/月",
+            "官網max月繳"
+          ],
+          "price": 100,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Ultra",
+          "aliases": [
+            "20x",
+            "20倍",
+            "max20",
+            "ultra",
+            "ultraus$200",
+            "ultra月繳",
+            "ultra月繳官網",
+            "us$200/月",
+            "官網ultra月繳"
+          ],
+          "price": 200,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "prous$200",
+            "pro年繳",
+            "pro年繳官網",
+            "us$200/年",
+            "官網pro年繳"
+          ],
+          "price": 200,
+          "currency": "USD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Pro（App Store）",
+          "aliases": [
+            "appstorepro月繳",
+            "nt$690/月",
+            "pront$690",
+            "pro月繳appstore"
+          ],
+          "price": 690,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Max 5 倍（App Store）",
+          "aliases": [
+            "appstoremax月繳",
+            "maxnt$3990",
+            "max月繳appstore",
+            "nt$3990/月"
+          ],
+          "price": 3990,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Ultra（App Store）",
+          "aliases": [
+            "appstoreultra月繳",
+            "nt$7990/月",
+            "ultrant$7990",
+            "ultra月繳appstore"
+          ],
+          "price": 7990,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro（App Store）",
+          "aliases": [
+            "appstorepro年繳",
+            "nt$6990/年",
+            "pront$6990",
+            "pro年繳appstore"
+          ],
+          "price": 6990,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Google AI",
+      "template": "Google AI",
+      "category": "ai",
+      "url": "https://one.google.com/about/plans?hl=zh_TW",
+      "keywords": [
+        "gemini",
+        "google ai plus",
+        "google ai pro",
+        "googleai plus",
+        "googleai pro"
+      ],
+      "plans": [
+        {
+          "name": "Google AI Plus",
+          "aliases": [
+            "aiplus",
+            "googleaiplus",
+            "googleaiplus月繳",
+            "googleaiplus月繳官網",
+            "官網googleaiplus月繳",
+            "nt$165/月",
+            "googleaiplusnt$165"
+          ],
+          "price": 165,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Google AI Pro",
+          "aliases": [
+            "aipro",
+            "googleaipro",
+            "googleaipront$650",
+            "googleaipro月繳",
+            "googleaipro月繳官網",
+            "googleaipro（5tb）",
+            "nt$650/月",
+            "官網googleaipro月繳"
+          ],
+          "price": 650,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Google AI Ultra",
+          "aliases": [
+            "aiultra",
+            "googleaiultra",
+            "googleaiultra月繳",
+            "nt$3300/月"
+          ],
+          "price": 3300,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Perplexity",
+      "template": "Perplexity",
+      "category": "ai",
+      "url": "https://www.perplexity.ai/zh/hub/blog/ai-costs",
+      "keywords": [
+        "perplexity"
+      ],
+      "plans": [
+        {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "pro月繳",
+            "us$20/月"
+          ],
+          "price": 20,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Max",
+          "aliases": [
+            "max",
+            "max月繳",
+            "us$200/月"
+          ],
+          "price": 200,
+          "currency": "USD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Midjourney",
+      "template": "Midjourney",
+      "category": "ai",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "keywords": [
+        "midjourney"
+      ],
+      "plans": [
+        {
+          "name": "Basic",
+          "aliases": [
+            "basic",
+            "basic月繳",
+            "us$10/月"
+          ],
+          "price": 10,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Standard",
+          "aliases": [
+            "standard",
+            "standard月繳",
+            "us$30/月"
+          ],
+          "price": 30,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "pro月繳",
+            "us$60/月"
+          ],
+          "price": 60,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Mega",
+          "aliases": [
+            "mega",
+            "mega月繳",
+            "us$120/月"
+          ],
+          "price": 120,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Basic",
+          "aliases": [
+            "basic",
+            "basic年繳",
+            "us$96/年"
+          ],
+          "price": 96,
+          "currency": "USD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Standard",
+          "aliases": [
+            "standard",
+            "standard年繳",
+            "us$288/年"
+          ],
+          "price": 288,
+          "currency": "USD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "pro年繳",
+            "us$576/年"
+          ],
+          "price": 576,
+          "currency": "USD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Mega",
+          "aliases": [
+            "mega",
+            "mega年繳",
+            "us$1152/年"
+          ],
+          "price": 1152,
+          "currency": "USD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "GitHub Copilot",
+      "template": "GitHub Copilot",
+      "category": "ai",
+      "url": "https://github.com/features/copilot/plans",
+      "keywords": [
+        "github copilot",
+        "github.com/copilot"
+      ],
+      "plans": [
+        {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "pro月繳",
+            "us$10/月"
+          ],
+          "price": 10,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Pro+",
+          "aliases": [
+            "pro+",
+            "pro+月繳",
+            "us$39/月"
+          ],
+          "price": 39,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Max",
+          "aliases": [
+            "max",
+            "max月繳",
+            "us$100/月"
+          ],
+          "price": 100,
+          "currency": "USD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "iCloud+",
+      "template": "iCloud+",
+      "category": "cloud",
+      "url": "https://www.apple.com/tw/icloud/",
+      "keywords": [
+        "icloud",
+        "icloud+"
+      ],
+      "plans": [
+        {
+          "name": "50 GB",
+          "aliases": [
+            "50gb",
+            "50gb月繳",
+            "nt$30/月"
+          ],
+          "price": 30,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "200 GB",
+          "aliases": [
+            "200gb",
+            "200gb月繳",
+            "nt$90/月"
+          ],
+          "price": 90,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "2 TB",
+          "aliases": [
+            "2tb",
+            "2tb月繳",
+            "nt$300/月"
+          ],
+          "price": 300,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "6 TB",
+          "aliases": [
+            "6tb",
+            "6tb月繳",
+            "nt$900/月"
+          ],
+          "price": 900,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "12 TB",
+          "aliases": [
+            "12tb",
+            "12tb月繳",
+            "nt$1790/月"
+          ],
+          "price": 1790,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Google One",
+      "template": "Google One",
+      "category": "cloud",
+      "url": "https://one.google.com/about/plans?hl=zh_TW",
+      "keywords": [
+        "google one",
+        "google 雲端硬碟",
+        "google雲端硬碟",
+        "google drive"
+      ],
+      "plans": [
+        {
+          "name": "100 GB",
+          "aliases": [
+            "100gb",
+            "nt$65/月",
+            "基本版100gb",
+            "基本版100gbnt$65",
+            "基本版100gb月繳",
+            "基本版100gb月繳官網",
+            "官網基本版100gb月繳"
+          ],
+          "price": 65,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "200 GB（App Store）",
+          "aliases": [
+            "200gbnt$90",
+            "200gb月繳appstore",
+            "appstore200gb月繳",
+            "nt$90/月"
+          ],
+          "price": 90,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "100 GB（App Store）",
+          "aliases": [
+            "100gbnt$650",
+            "100gb年繳appstore",
+            "appstore100gb年繳",
+            "nt$650/年"
+          ],
+          "price": 650,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "200 GB（App Store）",
+          "aliases": [
+            "200gbnt$900",
+            "200gb年繳appstore",
+            "appstore200gb年繳",
+            "nt$900/年"
+          ],
+          "price": 900,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "2 TB（Google AI Plus）",
+          "aliases": [
+            "2tb"
+          ],
+          "price": 330,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "template": "Dropbox",
+      "category": "cloud",
+      "url": "https://www.dropbox.com/buy/plus",
+      "keywords": [
+        "dropbox"
+      ],
+      "plans": [
+        {
+          "name": "Plus",
+          "aliases": [
+            "plus",
+            "plus2tb",
+            "plus2tbus$11.99",
+            "plus2tb月繳",
+            "plus2tb月繳官網",
+            "plus2tb（未稅）",
+            "us$11.99/月",
+            "官網plus2tb月繳"
+          ],
+          "price": 11.99,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Plus",
+          "aliases": [
+            "plus",
+            "plus2tb",
+            "plus2tbus$125.87",
+            "plus2tb年繳",
+            "plus2tb年繳官網",
+            "plus2tb（含5%稅）",
+            "us$125.87/年",
+            "官網plus2tb年繳"
+          ],
+          "price": 125.87,
+          "currency": "USD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Plus（App Store）",
+          "aliases": [
+            "appstoreplus2tb月繳",
+            "nt$400/月",
+            "plus2tbnt$400",
+            "plus2tb月繳appstore"
+          ],
+          "price": 400,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Plus（App Store）",
+          "aliases": [
+            "appstoreplus2tb年繳",
+            "nt$3990/年",
+            "plus2tbnt$3990",
+            "plus2tb年繳appstore"
+          ],
+          "price": 3990,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft 365",
+      "template": "Microsoft 365",
+      "category": "cloud",
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products",
+      "keywords": [
+        "microsoft 365",
+        "office 365"
+      ],
+      "plans": [
+        {
+          "name": "個人版",
+          "aliases": [
+            "nt$309/月",
+            "個人版",
+            "個人版月繳"
+          ],
+          "price": 309,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家用版",
+          "aliases": [
+            "nt$419/月",
+            "家用版",
+            "家用版月繳"
+          ],
+          "price": 419,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "進階版",
+          "aliases": [
+            "nt$669/月",
+            "進階版",
+            "進階版premium",
+            "進階版premium月繳"
+          ],
+          "price": 669,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人版",
+          "aliases": [
+            "nt$3090/年",
+            "個人版",
+            "個人版年繳"
+          ],
+          "price": 3090,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "家用版",
+          "aliases": [
+            "nt$4190/年",
+            "家用版",
+            "家用版年繳"
+          ],
+          "price": 4190,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "進階版",
+          "aliases": [
+            "nt$6690/年",
+            "進階版",
+            "進階版premium",
+            "進階版premium年繳"
+          ],
+          "price": 6690,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Apple One",
+      "template": "Apple One",
+      "category": "cloud",
+      "url": "https://www.apple.com/tw/apple-one/",
+      "keywords": [
+        "apple one",
+        "appleone"
+      ],
+      "plans": [
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$390/月",
+            "個人",
+            "個人月繳"
+          ],
+          "price": 390,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "家庭",
+          "aliases": [
+            "nt$490/月",
+            "家庭",
+            "家庭月繳"
+          ],
+          "price": 490,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "蝦皮 VIP",
+      "template": "蝦皮 VIP",
+      "category": "lifestyle",
+      "url": "https://help.shopee.tw/portal/4/article/190432",
+      "keywords": [
+        "shopee vip",
+        "蝦皮 vip",
+        "蝦皮vip"
+      ],
+      "plans": [
+        {
+          "name": "1 個月方案",
+          "aliases": [
+            "1個月方案",
+            "1個月方案月繳",
+            "nt$59/月"
+          ],
+          "price": 59,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "3 個月方案",
+          "aliases": [
+            "3個月方案",
+            "3個月方案季繳",
+            "nt$159/季"
+          ],
+          "price": 159,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "12 個月方案",
+          "aliases": [
+            "12個月方案",
+            "12個月方案年繳",
+            "nt$365/年"
+          ],
+          "price": 365,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "酷澎 WOW 會員",
+      "template": "酷澎 WOW 會員",
+      "category": "lifestyle",
+      "url": "https://tw.coupangcorp.com/archives/6797/",
+      "keywords": [
+        "coupang wow",
+        "wow 會員",
+        "酷澎 wow",
+        "酷澎",
+        "coupang"
+      ],
+      "plans": [
+        {
+          "name": "WOW 會員",
+          "aliases": [
+            "nt$59/月",
+            "wow會員",
+            "wow會員月繳"
+          ],
+          "price": 59,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "momo",
+      "template": "momo",
+      "category": "lifestyle",
+      "url": "https://www.momoshop.com.tw/edm/cmmedm.jsp?npn=1vEIc0TTa8JM",
+      "keywords": [
+        "momo富邦媒",
+        "mopro"
+      ],
+      "plans": [
+        {
+          "name": "moPro",
+          "aliases": [
+            "mopro",
+            "mopro月繳",
+            "nt$49/月"
+          ],
+          "price": 49,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "moPro VIP",
+          "aliases": [
+            "moprovip",
+            "moprovip年繳",
+            "nt$2399/年"
+          ],
+          "price": 2399,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "uniopen PRIMA",
+      "template": "uniopen PRIMA",
+      "category": "lifestyle",
+      "url": "https://event.openpoint.com.tw/uniopenprima/index.aspx",
+      "keywords": [
+        "openpoint",
+        "uniopen",
+        "uniopen prima"
+      ],
+      "plans": [
+        {
+          "name": "PRIMA 年費",
+          "aliases": [
+            "prima年費",
+            "prima年費年繳",
+            "prima年費（常態續訂）"
+          ],
+          "price": null,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Uber One",
+      "template": "Uber One",
+      "category": "lifestyle",
+      "url": "https://www.uber.com/tw/zh-tw/u/uber-one/",
+      "keywords": [
+        "uber one",
+        "uberone"
+      ],
+      "plans": [
+        {
+          "name": "Uber One",
+          "aliases": [
+            "nt$199/月",
+            "uberone",
+            "uberone月繳"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Uber One",
+          "aliases": [
+            "nt$1990/年",
+            "uberone",
+            "uberone年繳"
+          ],
+          "price": 1990,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "foodpanda pandapro",
+      "template": "foodpanda pandapro",
+      "category": "lifestyle",
+      "url": "https://www.foodpanda.com.tw/contents/subscription-faq",
+      "keywords": [
+        "foodpanda pro",
+        "pandapro"
+      ],
+      "plans": [
+        {
+          "name": "pandapro",
+          "aliases": [
+            "pandapro",
+            "pandapro月繳"
+          ],
+          "price": 119,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "pandapro",
+          "aliases": [
+            "pandapro",
+            "pandapro年繳"
+          ],
+          "price": null,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Adobe Creative Cloud",
+      "template": "Adobe Creative Cloud",
+      "category": "productivity",
+      "url": "https://www.adobe.com/tw/creativecloud.html",
+      "keywords": [
+        "adobe creative cloud",
+        "adobe photography",
+        "creative cloud"
+      ],
+      "plans": [
+        {
+          "name": "Pro 個人版（年約月付）",
+          "aliases": [
+            "creativecloudpro個人版",
+            "creativecloudpro個人版月繳",
+            "creativecloudpro個人版（年約按月付，續訂）",
+            "nt$2310/月",
+            "pro個人版（年約月付）"
+          ],
+          "price": 2310,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Canva",
+      "template": "Canva",
+      "category": "productivity",
+      "url": "https://www.canva.com/zh_tw/pricing/",
+      "keywords": [
+        "canva"
+      ],
+      "plans": [
+        {
+          "name": "Pro",
+          "aliases": [
+            "nt$450/月",
+            "pro",
+            "pront$450",
+            "pro月繳",
+            "pro月繳官網",
+            "pro（1人）",
+            "官網pro月繳"
+          ],
+          "price": 450,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "商業版（每人）",
+          "aliases": [
+            "nt$630/月",
+            "商業版",
+            "商業版nt$630",
+            "商業版月繳",
+            "商業版月繳官網",
+            "商業版（每人）",
+            "官網商業版月繳"
+          ],
+          "price": 630,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "商業版（每人，App Store）",
+          "aliases": [
+            "appstore商用版年繳",
+            "nt$6300/年",
+            "商用版nt$6300",
+            "商用版年繳appstore"
+          ],
+          "price": 6300,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "Notion",
+      "template": "Notion",
+      "category": "productivity",
+      "url": "https://www.notion.com/zh-tw/pricing",
+      "keywords": [
+        "notion",
+        "notion.so"
+      ],
+      "plans": [
+        {
+          "name": "Plus（每人）",
+          "aliases": [
+            "plus",
+            "plus月繳",
+            "plus（每人）",
+            "us$12/月"
+          ],
+          "price": 12,
+          "currency": "USD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch Online",
+      "template": "Nintendo Switch Online",
+      "category": "gaming",
+      "url": "https://support.nintendo.com/tw/switch/support/nintendo_switch_online/01.html",
+      "keywords": [
+        "nintendo switch online"
+      ],
+      "plans": [
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$79/月",
+            "個人",
+            "個人月繳"
+          ],
+          "price": 79,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$199/季",
+            "個人",
+            "個人季繳"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "個人",
+          "aliases": [
+            "nt$599/年",
+            "個人",
+            "個人年繳"
+          ],
+          "price": 599,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "家庭",
+          "aliases": [
+            "nt$1179/年",
+            "家庭",
+            "家庭年繳"
+          ],
+          "price": 1179,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "個人＋擴充包",
+          "aliases": [
+            "nt$1279/年",
+            "個人＋擴充包",
+            "個人＋擴充包年繳"
+          ],
+          "price": 1279,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "家庭＋擴充包",
+          "aliases": [
+            "nt$2399/年",
+            "家庭＋擴充包",
+            "家庭＋擴充包年繳"
+          ],
+          "price": 2399,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation Plus",
+      "template": "PlayStation Plus",
+      "category": "gaming",
+      "url": "https://store.playstation.com/zh-hant-tw/concept/10004507/",
+      "keywords": [
+        "playstation plus",
+        "ps plus"
+      ],
+      "plans": [
+        {
+          "name": "基本",
+          "aliases": [
+            "基本",
+            "基本月繳",
+            "基本（續扣）"
+          ],
+          "price": 290,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "升級",
+          "aliases": [
+            "升級",
+            "升級月繳"
+          ],
+          "price": 430,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "高級",
+            "高級月繳"
+          ],
+          "price": 500,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Game Pass",
+      "template": "Xbox Game Pass",
+      "category": "gaming",
+      "url": "https://www.xbox.com/zh-TW/games/store/xbox-game-pass-ultimate/cfq7ttc0khs0",
+      "keywords": [
+        "pc game pass",
+        "xbox game pass"
+      ],
+      "plans": [
+        {
+          "name": "Essential",
+          "aliases": [
+            "essential",
+            "essential月繳",
+            "nt$259/月"
+          ],
+          "price": 259,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "PC Game Pass",
+          "aliases": [
+            "nt$339/月",
+            "pcgamepass",
+            "pcgamepass月繳"
+          ],
+          "price": 339,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Premium",
+          "aliases": [
+            "nt$349/月",
+            "premium",
+            "premium月繳"
+          ],
+          "price": 349,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Ultimate",
+          "aliases": [
+            "nt$449/月",
+            "ultimate",
+            "ultimate月繳"
+          ],
+          "price": 449,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Apple Arcade",
+      "template": "Apple Arcade",
+      "category": "gaming",
+      "url": "https://www.apple.com/tw/apple-arcade/",
+      "keywords": [
+        "apple arcade"
+      ],
+      "plans": [
+        {
+          "name": "Arcade",
+          "aliases": [
+            "arcade",
+            "arcade月繳",
+            "nt$220/月"
+          ],
+          "price": 220,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Arcade",
+          "aliases": [
+            "arcade",
+            "arcade年繳",
+            "nt$1690/年"
+          ],
+          "price": 1690,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "天下雜誌",
+      "template": "天下雜誌",
+      "category": "reading",
+      "url": "https://www.cw.com.tw/member/help/faq?main=2&sub=14",
+      "keywords": [
+        "天下全閱讀",
+        "天下雜誌"
+      ],
+      "plans": [
+        {
+          "name": "天下全閱讀",
+          "aliases": [
+            "nt$790/季",
+            "天下全閱讀",
+            "天下全閱讀nt$790",
+            "天下全閱讀季繳",
+            "天下全閱讀季繳官網",
+            "官網天下全閱讀季繳"
+          ],
+          "price": 790,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "天下全閱讀",
+          "aliases": [
+            "nt$2980/年",
+            "天下全閱讀",
+            "天下全閱讀nt$2980",
+            "天下全閱讀年繳",
+            "天下全閱讀年繳官網",
+            "官網天下全閱讀年繳"
+          ],
+          "price": 2980,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "天下全閱讀（App Store）",
+          "aliases": [
+            "appstore天下全閱讀月繳",
+            "nt$300/月",
+            "天下全閱讀nt$300",
+            "天下全閱讀月繳appstore"
+          ],
+          "price": 300,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "商業周刊",
+      "template": "商業周刊",
+      "category": "reading",
+      "url": "https://www.businessweekly.com.tw/bookshop/magazine/EventProductNew?prodno=PROD000015776",
+      "keywords": [
+        "商周",
+        "商業周刊"
+      ],
+      "plans": [
+        {
+          "name": "數位訂閱",
+          "aliases": [
+            "nt$263/月",
+            "數位訂閱",
+            "數位訂閱月繳",
+            "數位訂閱（半年方案期滿後續扣）"
+          ],
+          "price": 290,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "報導者",
+      "template": "報導者",
+      "category": "reading",
+      "url": "https://support.twreporter.org/",
+      "keywords": [
+        "twreporter",
+        "報導者"
+      ],
+      "plans": [
+        {
+          "name": "每月贊助",
+          "aliases": [
+            "每月贊助",
+            "每月贊助月繳",
+            "每月贊助（自訂金額）"
+          ],
+          "price": null,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "Rakuten Kobo",
+      "template": "Rakuten Kobo",
+      "category": "reading",
+      "url": "https://www.kobo.com/tw/zh/plus",
+      "keywords": [
+        "kobo plus",
+        "rakuten kobo",
+        "樂天kobo"
+      ],
+      "plans": [
+        {
+          "name": "Kobo Plus 電子書",
+          "aliases": [
+            "koboplus電子書",
+            "koboplus電子書月繳",
+            "nt$199/月"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Kobo Plus 有聲書",
+          "aliases": [
+            "koboplus有聲書",
+            "koboplus有聲書月繳",
+            "nt$199/月"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Kobo Plus 電子書＋有聲書",
+          "aliases": [
+            "koboplus電子書＋有聲書",
+            "koboplus電子書＋有聲書月繳",
+            "nt$259/月"
+          ],
+          "price": 259,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "聯合報",
+      "template": "聯合報",
+      "category": "reading",
+      "url": "https://vip.udn.com/vip/order",
+      "keywords": [
+        "vip.udn.com",
+        "聯合報",
+        "聯合報數位版"
+      ],
+      "plans": [
+        {
+          "name": "教育單頻道",
+          "aliases": [
+            "nt$70/月",
+            "教育單頻道",
+            "教育單頻道月繳"
+          ],
+          "price": 70,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "全閱讀",
+          "aliases": [
+            "nt$90/月",
+            "全閱讀",
+            "數位全閱讀",
+            "數位全閱讀月繳"
+          ],
+          "price": 90,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "全閱讀",
+          "aliases": [
+            "nt$880/年",
+            "全閱讀",
+            "數位全閱讀",
+            "數位全閱讀年繳"
+          ],
+          "price": 880,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "全閱讀 Premium",
+          "aliases": [
+            "nt$1290/年",
+            "全閱讀premium",
+            "數位全閱讀premium",
+            "數位全閱讀premium年繳",
+            "數位全閱讀premium（含紐約時報）"
+          ],
+          "price": 1290,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "經濟日報",
+      "template": "經濟日報",
+      "category": "reading",
+      "url": "https://money.udn.com/money/order?from=vip_landingpage",
+      "keywords": [
+        "money.udn",
+        "經濟日報"
+      ],
+      "plans": [
+        {
+          "name": "數位訂閱",
+          "aliases": [
+            "nt$290/月",
+            "數位訂閱",
+            "數位訂閱月繳"
+          ],
+          "price": 290,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "數位訂閱",
+          "aliases": [
+            "nt$1990/年",
+            "數位訂閱",
+            "數位訂閱年繳"
+          ],
+          "price": 1990,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "聯經雙報",
+          "aliases": [
+            "nt$2790/年",
+            "聯合報＋經濟日報",
+            "聯合報＋經濟日報年繳",
+            "聯合報＋經濟日報（續訂）",
+            "聯經雙報"
+          ],
+          "price": 2790,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "World Gym",
+      "template": "World Gym",
+      "category": "fitness",
+      "url": "https://www.worldgymtaiwan.com/faqs",
+      "keywords": [
+        "world gym",
+        "世界健身"
+      ],
+      "plans": [
+        {
+          "name": "俱樂部會籍",
+          "aliases": [
+            "俱樂部會籍",
+            "俱樂部會籍月繳"
+          ],
+          "price": null,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "嘟嘟房",
+      "template": "嘟嘟房",
+      "category": "other",
+      "url": "https://www.dodohome.com.tw/",
+      "keywords": [
+        "dodohome",
+        "嘟嘟房"
+      ],
+      "plans": [
+        {
+          "name": "停車月租",
+          "aliases": [
+            "停車月租",
+            "停車月租月繳",
+            "停車月租（依場站）"
+          ],
+          "price": null,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "NordVPN",
+      "template": "NordVPN",
+      "category": "other",
+      "url": "https://nordvpn.com/zh-tw/pricing/",
+      "keywords": [
+        "nord vpn",
+        "nordvpn"
+      ],
+      "plans": [
+        {
+          "name": "基本",
+          "aliases": [
+            "nt$419/月",
+            "基本",
+            "基本月繳"
+          ],
+          "price": 419,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "完整",
+          "aliases": [
+            "nt$559/月",
+            "完整",
+            "完整月繳"
+          ],
+          "price": 559,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "完整尊爵",
+          "aliases": [
+            "nt$609/月",
+            "完整尊爵",
+            "完整尊爵月繳"
+          ],
+          "price": 609,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "基本",
+          "aliases": [
+            "nt$4068/年",
+            "基本",
+            "基本年繳",
+            "基本（長約促銷期後續訂）"
+          ],
+          "price": 4068,
+          "currency": "TWD",
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "name": "LINE Premium",
+      "template": "LINE Premium",
+      "category": "other",
+      "url": "https://linepremium.landpress.line.me/20260413",
+      "keywords": [
+        "line premium",
+        "linepremium會員"
+      ],
+      "plans": [
+        {
+          "name": "會員",
+          "aliases": [
+            "appstore會員月繳",
+            "nt$165/月",
+            "會員nt$165",
+            "會員月繳appstore"
+          ],
+          "price": 165,
+          "currency": "TWD",
+          "cycle": "monthly"
+        }
+      ]
+    }
+  ]
+}
