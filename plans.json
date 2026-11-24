@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-11-23",
+  "version": 5,
+  "updatedAt": "2026-11-24",
   "freeLimit": 3,
   "services": [
     {
@@ -1126,6 +1126,18 @@
           "cycle": "monthly"
         },
         {
+          "name": "Plus（App Store）",
+          "aliases": [
+            "appstoreplus月繳",
+            "nt$690/月",
+            "plusnt$690",
+            "plus月繳appstore"
+          ],
+          "price": 690,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
           "name": "Pro 100（App Store）",
           "aliases": [
             "appstorepro100月繳",
@@ -1188,7 +1200,7 @@
           "cycle": "monthly"
         },
         {
-          "name": "Max 5 倍",
+          "name": "Max",
           "aliases": [
             "5x",
             "5倍",
@@ -1249,7 +1261,7 @@
           "cycle": "monthly"
         },
         {
-          "name": "Max 5 倍（App Store）",
+          "name": "Max（App Store）",
           "aliases": [
             "appstoremax月繳",
             "maxnt$3990",
@@ -1692,14 +1704,13 @@
           "aliases": [
             "plus",
             "plus2tb",
-            "plus2tbus$125.87",
+            "plus2tbus$119.88",
             "plus2tb年繳",
             "plus2tb年繳官網",
-            "plus2tb（含5%稅）",
-            "us$125.87/年",
+            "us$119.88/年",
             "官網plus2tb年繳"
           ],
-          "price": 125.87,
+          "price": 119.88,
           "currency": "USD",
           "cycle": "yearly"
         },
@@ -1937,6 +1948,17 @@
           "cycle": "monthly"
         },
         {
+          "name": "moPro",
+          "aliases": [
+            "mopro",
+            "mopro年繳",
+            "nt$299/年"
+          ],
+          "price": 299,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
           "name": "moPro VIP",
           "aliases": [
             "moprovip",
@@ -2060,6 +2082,65 @@
             "pro個人版（年約月付）"
           ],
           "price": 2310,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Standard（年約月付）",
+          "aliases": [
+            "creativecloudstandard",
+            "nt$1785/月",
+            "standard",
+            "standard（年約月付）"
+          ],
+          "price": 1785,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "攝影 1TB（年約月付）",
+          "aliases": [
+            "adobephotography",
+            "nt$704/月",
+            "photography",
+            "攝影",
+            "攝影1tb（年約月付）",
+            "攝影計劃"
+          ],
+          "price": 704,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Photoshop（年約月付）",
+          "aliases": [
+            "nt$819/月",
+            "photoshop",
+            "photoshop（年約月付）"
+          ],
+          "price": 819,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Lightroom（年約月付）",
+          "aliases": [
+            "lightroom",
+            "lightroom（年約月付）",
+            "nt$420/月"
+          ],
+          "price": 420,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Acrobat Pro（年約月付）",
+          "aliases": [
+            "acrobat",
+            "acrobatpro",
+            "acrobatpro（年約月付）"
+          ],
+          "price": 704,
           "currency": "TWD",
           "cycle": "monthly"
         }
@@ -2259,6 +2340,78 @@
           "price": 500,
           "currency": "TWD",
           "cycle": "monthly"
+        },
+        {
+          "name": "基本",
+          "aliases": [
+            "nt$750/季",
+            "基本",
+            "基本3個月",
+            "基本季繳"
+          ],
+          "price": 750,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "升級",
+          "aliases": [
+            "nt$1210/季",
+            "升級",
+            "升級3個月",
+            "升級季繳"
+          ],
+          "price": 1210,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$1430/季",
+            "高級",
+            "高級3個月",
+            "高級季繳"
+          ],
+          "price": 1430,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "基本",
+          "aliases": [
+            "nt$2068/年",
+            "基本",
+            "基本12個月",
+            "基本年繳"
+          ],
+          "price": 2068,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "升級",
+          "aliases": [
+            "nt$3488/年",
+            "升級",
+            "升級12個月",
+            "升級年繳"
+          ],
+          "price": 3488,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "高級",
+          "aliases": [
+            "nt$4078/年",
+            "高級",
+            "高級12個月",
+            "高級年繳"
+          ],
+          "price": 4078,
+          "currency": "TWD",
+          "cycle": "yearly"
         }
       ]
     },
