@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-11-24",
+  "version": 6,
+  "updatedAt": "2026-11-26",
   "freeLimit": 3,
   "services": [
     {
@@ -14,6 +14,7 @@
       "plans": [
         {
           "name": "基本",
+          "nameEn": "Basic",
           "aliases": [
             "basic",
             "nt$290/月",
@@ -26,6 +27,7 @@
         },
         {
           "name": "標準",
+          "nameEn": "Standard",
           "aliases": [
             "nt$380/月",
             "standard",
@@ -38,6 +40,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$460/月",
             "premium",
@@ -62,6 +65,7 @@
       "plans": [
         {
           "name": "標準",
+          "nameEn": "Standard",
           "aliases": [
             "nt$285/月",
             "官網標準月繳",
@@ -76,6 +80,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$335/月",
             "官網高級月繳",
@@ -90,6 +95,7 @@
         },
         {
           "name": "標準",
+          "nameEn": "Standard",
           "aliases": [
             "nt$2790/年",
             "官網標準年繳",
@@ -104,6 +110,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$3280/年",
             "官網高級年繳",
@@ -130,6 +137,7 @@
       "plans": [
         {
           "name": "Lite 個人",
+          "nameEn": "Lite",
           "aliases": [
             "lite個人",
             "nt$119/月",
@@ -145,6 +153,7 @@
         },
         {
           "name": "學生",
+          "nameEn": "Student",
           "aliases": [
             "nt$119/月",
             "學生",
@@ -159,6 +168,7 @@
         },
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$199/月",
             "個人",
@@ -173,6 +183,7 @@
         },
         {
           "name": "雙人",
+          "nameEn": "Duo",
           "aliases": [
             "nt$299/月",
             "官網雙人月繳",
@@ -187,6 +198,7 @@
         },
         {
           "name": "家庭",
+          "nameEn": "Family",
           "aliases": [
             "nt$479/月",
             "官網家庭月繳",
@@ -201,6 +213,7 @@
         },
         {
           "name": "個人（App Store）",
+          "nameEn": "Individual (App Store)",
           "aliases": [
             "appstore個人月繳",
             "nt$260/月",
@@ -213,6 +226,7 @@
         },
         {
           "name": "雙人（App Store）",
+          "nameEn": "Duo (App Store)",
           "aliases": [
             "appstore雙人月繳",
             "nt$390/月",
@@ -225,6 +239,7 @@
         },
         {
           "name": "家庭（App Store）",
+          "nameEn": "Family (App Store)",
           "aliases": [
             "appstore家庭月繳",
             "nt$630/月",
@@ -239,6 +254,7 @@
     },
     {
       "name": "friDay影音",
+      "nameEn": "friDay Video",
       "template": "friDay影音",
       "category": "video",
       "url": "https://video.friday.tw/packages",
@@ -250,6 +266,7 @@
       "plans": [
         {
           "name": "影劇暢看",
+          "nameEn": "Unlimited",
           "aliases": [
             "nt$199/月",
             "官網影劇暢看月繳",
@@ -264,6 +281,7 @@
         },
         {
           "name": "單片自由選",
+          "nameEn": "Pay Per Title",
           "aliases": [
             "nt$250/月",
             "單片自由選",
@@ -278,6 +296,7 @@
         },
         {
           "name": "影劇暢看（App Store）",
+          "nameEn": "Unlimited (App Store)",
           "aliases": [
             "appstore影劇館月租無限看月繳",
             "nt$240/月",
@@ -317,6 +336,7 @@
         },
         {
           "name": "豪華",
+          "nameEn": "Deluxe",
           "aliases": [
             "nt$250/月",
             "官網豪華月租月繳",
@@ -349,6 +369,7 @@
         },
         {
           "name": "豪華",
+          "nameEn": "Deluxe",
           "aliases": [
             "nt$550/季",
             "官網豪華季訂季繳",
@@ -381,6 +402,7 @@
         },
         {
           "name": "返利黑卡",
+          "nameEn": "Cashback Black Card",
           "aliases": [
             "nt$1780/年",
             "官網返利黑卡年繳",
@@ -408,6 +430,7 @@
         },
         {
           "name": "豪華（App Store）",
+          "nameEn": "Deluxe (App Store)",
           "aliases": [
             "appstore豪華年訂年繳",
             "nt$1790/年",
@@ -432,6 +455,7 @@
       "plans": [
         {
           "name": "頻道限定",
+          "nameEn": "Channels Only",
           "aliases": [
             "nt$120/月",
             "官網頻道限定月繳",
@@ -446,6 +470,7 @@
         },
         {
           "name": "標準",
+          "nameEn": "Standard",
           "aliases": [
             "nt$250/月",
             "官網標準訂閱月繳",
@@ -461,6 +486,7 @@
         },
         {
           "name": "超值",
+          "nameEn": "Value",
           "aliases": [
             "nt$350/月",
             "官網超值共享月繳",
@@ -476,6 +502,7 @@
         },
         {
           "name": "標準（App Store）",
+          "nameEn": "Standard (App Store)",
           "aliases": [
             "appstore標準訂閱月繳",
             "nt$270/月",
@@ -488,6 +515,7 @@
         },
         {
           "name": "超值（App Store）",
+          "nameEn": "Value (App Store)",
           "aliases": [
             "appstore超值訂閱月付月繳",
             "nt$370/月",
@@ -512,6 +540,7 @@
       "plans": [
         {
           "name": "影劇館+",
+          "nameEn": "Movies & Drama+",
           "aliases": [
             "中華電信影劇館⁺月繳",
             "影劇館+",
@@ -525,6 +554,7 @@
         },
         {
           "name": "電視運動館",
+          "nameEn": "TV & Sports",
           "aliases": [
             "nt$399/季",
             "官網電視運動館季繳",
@@ -552,6 +582,7 @@
       "plans": [
         {
           "name": "單人",
+          "nameEn": "Single",
           "aliases": [
             "nt$240/月",
             "單人",
@@ -566,6 +597,7 @@
         },
         {
           "name": "雙人",
+          "nameEn": "Duo",
           "aliases": [
             "nt$360/月",
             "官網雙人月繳",
@@ -580,6 +612,7 @@
         },
         {
           "name": "四人",
+          "nameEn": "4 People",
           "aliases": [
             "nt$480/月",
             "四人",
@@ -594,6 +627,7 @@
         },
         {
           "name": "單人",
+          "nameEn": "Single",
           "aliases": [
             "nt$2400/年",
             "單人",
@@ -608,6 +642,7 @@
         },
         {
           "name": "雙人",
+          "nameEn": "Duo",
           "aliases": [
             "nt$3600/年",
             "官網雙人年繳",
@@ -622,6 +657,7 @@
         },
         {
           "name": "四人",
+          "nameEn": "4 People",
           "aliases": [
             "nt$4800/年",
             "四人",
@@ -636,6 +672,7 @@
         },
         {
           "name": "單人（App Store）",
+          "nameEn": "Single (App Store)",
           "aliases": [
             "appstore單人月繳",
             "nt$280/月",
@@ -648,6 +685,7 @@
         },
         {
           "name": "單人（App Store）",
+          "nameEn": "Single (App Store)",
           "aliases": [
             "appstore單人年繳",
             "nt$2800/年",
@@ -662,6 +700,7 @@
     },
     {
       "name": "愛奇藝",
+      "nameEn": "iQIYI",
       "template": "愛奇藝",
       "category": "video",
       "url": "https://www.iq.com/vip",
@@ -673,6 +712,7 @@
       "plans": [
         {
           "name": "黃金 VIP",
+          "nameEn": "Gold VIP",
           "aliases": [
             "nt$240/月",
             "黃金vip",
@@ -684,6 +724,7 @@
         },
         {
           "name": "鑽石 VIP",
+          "nameEn": "Diamond VIP",
           "aliases": [
             "nt$320/月",
             "鑽石vip",
@@ -695,6 +736,7 @@
         },
         {
           "name": "黃金 VIP",
+          "nameEn": "Gold VIP",
           "aliases": [
             "nt$630/季",
             "黃金vip",
@@ -720,6 +762,7 @@
       "plans": [
         {
           "name": "串流訂閱",
+          "nameEn": "Subscription",
           "aliases": [
             "nt$250/月",
             "串流訂閱",
@@ -766,6 +809,7 @@
       "plans": [
         {
           "name": "標準",
+          "nameEn": "Standard",
           "aliases": [
             "nt$220/月",
             "標準",
@@ -777,6 +821,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$299/月",
             "高級",
@@ -788,6 +833,7 @@
         },
         {
           "name": "標準",
+          "nameEn": "Standard",
           "aliases": [
             "nt$2190/年",
             "標準",
@@ -799,6 +845,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$2990/年",
             "高級",
@@ -821,6 +868,7 @@
       "plans": [
         {
           "name": "學生",
+          "nameEn": "Student",
           "aliases": [
             "nt$88/月",
             "student",
@@ -833,6 +881,7 @@
         },
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "individual",
             "nt$168/月",
@@ -845,6 +894,7 @@
         },
         {
           "name": "雙人",
+          "nameEn": "Duo",
           "aliases": [
             "duo",
             "nt$228/月",
@@ -857,6 +907,7 @@
         },
         {
           "name": "家庭",
+          "nameEn": "Family",
           "aliases": [
             "family",
             "nt$298/月",
@@ -880,6 +931,7 @@
       "plans": [
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$159/月",
             "個人",
@@ -894,6 +946,7 @@
         },
         {
           "name": "3 人家庭",
+          "nameEn": "Family of 3",
           "aliases": [
             "3人家庭",
             "3人家庭nt$229",
@@ -908,6 +961,7 @@
         },
         {
           "name": "6 人家庭",
+          "nameEn": "Family of 6",
           "aliases": [
             "6人家庭",
             "6人家庭nt$260",
@@ -933,6 +987,7 @@
       "plans": [
         {
           "name": "學生",
+          "nameEn": "Student",
           "aliases": [
             "nt$90/月",
             "學生",
@@ -944,6 +999,7 @@
         },
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$165/月",
             "個人",
@@ -955,6 +1011,7 @@
         },
         {
           "name": "家庭",
+          "nameEn": "Family",
           "aliases": [
             "nt$295/月",
             "家庭",
@@ -978,6 +1035,7 @@
       "plans": [
         {
           "name": "學生",
+          "nameEn": "Student",
           "aliases": [
             "nt$89/月",
             "學生",
@@ -992,6 +1050,7 @@
         },
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$169/月",
             "個人",
@@ -1006,6 +1065,7 @@
         },
         {
           "name": "家庭",
+          "nameEn": "Family",
           "aliases": [
             "nt$269/月",
             "官網家庭月繳",
@@ -1020,6 +1080,7 @@
         },
         {
           "name": "個人（App Store）",
+          "nameEn": "Individual (App Store)",
           "aliases": [
             "appstore個人月繳",
             "nt$220/月",
@@ -1032,6 +1093,7 @@
         },
         {
           "name": "家庭（App Store）",
+          "nameEn": "Family (App Store)",
           "aliases": [
             "appstore家庭月繳",
             "nt$350/月",
@@ -1752,6 +1814,7 @@
       "plans": [
         {
           "name": "個人版",
+          "nameEn": "Personal",
           "aliases": [
             "nt$309/月",
             "個人版",
@@ -1763,6 +1826,7 @@
         },
         {
           "name": "家用版",
+          "nameEn": "Family",
           "aliases": [
             "nt$419/月",
             "家用版",
@@ -1774,6 +1838,7 @@
         },
         {
           "name": "進階版",
+          "nameEn": "Premium",
           "aliases": [
             "nt$669/月",
             "進階版",
@@ -1786,6 +1851,7 @@
         },
         {
           "name": "個人版",
+          "nameEn": "Personal",
           "aliases": [
             "nt$3090/年",
             "個人版",
@@ -1797,6 +1863,7 @@
         },
         {
           "name": "家用版",
+          "nameEn": "Family",
           "aliases": [
             "nt$4190/年",
             "家用版",
@@ -1808,6 +1875,7 @@
         },
         {
           "name": "進階版",
+          "nameEn": "Premium",
           "aliases": [
             "nt$6690/年",
             "進階版",
@@ -1832,6 +1900,7 @@
       "plans": [
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$390/月",
             "個人",
@@ -1843,6 +1912,7 @@
         },
         {
           "name": "家庭",
+          "nameEn": "Family",
           "aliases": [
             "nt$490/月",
             "家庭",
@@ -1856,6 +1926,7 @@
     },
     {
       "name": "蝦皮 VIP",
+      "nameEn": "Shopee VIP",
       "template": "蝦皮 VIP",
       "category": "lifestyle",
       "url": "https://help.shopee.tw/portal/4/article/190432",
@@ -1867,6 +1938,7 @@
       "plans": [
         {
           "name": "1 個月方案",
+          "nameEn": "1 Month",
           "aliases": [
             "1個月方案",
             "1個月方案月繳",
@@ -1878,6 +1950,7 @@
         },
         {
           "name": "3 個月方案",
+          "nameEn": "3 Months",
           "aliases": [
             "3個月方案",
             "3個月方案季繳",
@@ -1889,6 +1962,7 @@
         },
         {
           "name": "12 個月方案",
+          "nameEn": "12 Months",
           "aliases": [
             "12個月方案",
             "12個月方案年繳",
@@ -1902,6 +1976,7 @@
     },
     {
       "name": "酷澎 WOW 會員",
+      "nameEn": "Coupang WOW",
       "template": "酷澎 WOW 會員",
       "category": "lifestyle",
       "url": "https://tw.coupangcorp.com/archives/6797/",
@@ -1915,6 +1990,7 @@
       "plans": [
         {
           "name": "WOW 會員",
+          "nameEn": "WOW",
           "aliases": [
             "nt$59/月",
             "wow會員",
@@ -1984,6 +2060,7 @@
       "plans": [
         {
           "name": "PRIMA 年費",
+          "nameEn": "Annual",
           "aliases": [
             "prima年費",
             "prima年費年繳",
@@ -2074,6 +2151,7 @@
       "plans": [
         {
           "name": "Pro 個人版（年約月付）",
+          "nameEn": "Pro Individual (annual, billed monthly)",
           "aliases": [
             "creativecloudpro個人版",
             "creativecloudpro個人版月繳",
@@ -2087,6 +2165,7 @@
         },
         {
           "name": "Standard（年約月付）",
+          "nameEn": "Standard (annual, billed monthly)",
           "aliases": [
             "creativecloudstandard",
             "nt$1785/月",
@@ -2099,6 +2178,7 @@
         },
         {
           "name": "攝影 1TB（年約月付）",
+          "nameEn": "Photography 1TB (annual, billed monthly)",
           "aliases": [
             "adobephotography",
             "nt$704/月",
@@ -2113,6 +2193,7 @@
         },
         {
           "name": "Photoshop（年約月付）",
+          "nameEn": "Photoshop (annual, billed monthly)",
           "aliases": [
             "nt$819/月",
             "photoshop",
@@ -2124,6 +2205,7 @@
         },
         {
           "name": "Lightroom（年約月付）",
+          "nameEn": "Lightroom (annual, billed monthly)",
           "aliases": [
             "lightroom",
             "lightroom（年約月付）",
@@ -2135,6 +2217,7 @@
         },
         {
           "name": "Acrobat Pro（年約月付）",
+          "nameEn": "Acrobat Pro (annual, billed monthly)",
           "aliases": [
             "acrobat",
             "acrobatpro",
@@ -2172,6 +2255,7 @@
         },
         {
           "name": "商業版（每人）",
+          "nameEn": "Business (per person)",
           "aliases": [
             "nt$630/月",
             "商業版",
@@ -2187,6 +2271,7 @@
         },
         {
           "name": "商業版（每人，App Store）",
+          "nameEn": "Business (per person, App Store)",
           "aliases": [
             "appstore商用版年繳",
             "nt$6300/年",
@@ -2211,6 +2296,7 @@
       "plans": [
         {
           "name": "Plus（每人）",
+          "nameEn": "Plus (per person)",
           "aliases": [
             "plus",
             "plus月繳",
@@ -2234,6 +2320,7 @@
       "plans": [
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$79/月",
             "個人",
@@ -2245,6 +2332,7 @@
         },
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$199/季",
             "個人",
@@ -2256,6 +2344,7 @@
         },
         {
           "name": "個人",
+          "nameEn": "Individual",
           "aliases": [
             "nt$599/年",
             "個人",
@@ -2267,6 +2356,7 @@
         },
         {
           "name": "家庭",
+          "nameEn": "Family",
           "aliases": [
             "nt$1179/年",
             "家庭",
@@ -2278,6 +2368,7 @@
         },
         {
           "name": "個人＋擴充包",
+          "nameEn": "Individual + Expansion Pack",
           "aliases": [
             "nt$1279/年",
             "個人＋擴充包",
@@ -2289,6 +2380,7 @@
         },
         {
           "name": "家庭＋擴充包",
+          "nameEn": "Family + Expansion Pack",
           "aliases": [
             "nt$2399/年",
             "家庭＋擴充包",
@@ -2312,6 +2404,7 @@
       "plans": [
         {
           "name": "基本",
+          "nameEn": "Essential",
           "aliases": [
             "基本",
             "基本月繳",
@@ -2323,6 +2416,7 @@
         },
         {
           "name": "升級",
+          "nameEn": "Extra",
           "aliases": [
             "升級",
             "升級月繳"
@@ -2333,6 +2427,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "高級",
             "高級月繳"
@@ -2343,6 +2438,7 @@
         },
         {
           "name": "基本",
+          "nameEn": "Essential",
           "aliases": [
             "nt$750/季",
             "基本",
@@ -2355,6 +2451,7 @@
         },
         {
           "name": "升級",
+          "nameEn": "Extra",
           "aliases": [
             "nt$1210/季",
             "升級",
@@ -2367,6 +2464,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$1430/季",
             "高級",
@@ -2379,6 +2477,7 @@
         },
         {
           "name": "基本",
+          "nameEn": "Essential",
           "aliases": [
             "nt$2068/年",
             "基本",
@@ -2391,6 +2490,7 @@
         },
         {
           "name": "升級",
+          "nameEn": "Extra",
           "aliases": [
             "nt$3488/年",
             "升級",
@@ -2403,6 +2503,7 @@
         },
         {
           "name": "高級",
+          "nameEn": "Premium",
           "aliases": [
             "nt$4078/年",
             "高級",
@@ -2506,6 +2607,7 @@
     },
     {
       "name": "天下雜誌",
+      "nameEn": "CommonWealth Magazine",
       "template": "天下雜誌",
       "category": "reading",
       "url": "https://www.cw.com.tw/member/help/faq?main=2&sub=14",
@@ -2516,6 +2618,7 @@
       "plans": [
         {
           "name": "天下全閱讀",
+          "nameEn": "All Access",
           "aliases": [
             "nt$790/季",
             "天下全閱讀",
@@ -2530,6 +2633,7 @@
         },
         {
           "name": "天下全閱讀",
+          "nameEn": "All Access",
           "aliases": [
             "nt$2980/年",
             "天下全閱讀",
@@ -2544,6 +2648,7 @@
         },
         {
           "name": "天下全閱讀（App Store）",
+          "nameEn": "All Access (App Store)",
           "aliases": [
             "appstore天下全閱讀月繳",
             "nt$300/月",
@@ -2558,6 +2663,7 @@
     },
     {
       "name": "商業周刊",
+      "nameEn": "Business Weekly",
       "template": "商業周刊",
       "category": "reading",
       "url": "https://www.businessweekly.com.tw/bookshop/magazine/EventProductNew?prodno=PROD000015776",
@@ -2568,6 +2674,7 @@
       "plans": [
         {
           "name": "數位訂閱",
+          "nameEn": "Digital",
           "aliases": [
             "nt$263/月",
             "數位訂閱",
@@ -2582,6 +2689,7 @@
     },
     {
       "name": "報導者",
+      "nameEn": "The Reporter",
       "template": "報導者",
       "category": "reading",
       "url": "https://support.twreporter.org/",
@@ -2592,6 +2700,7 @@
       "plans": [
         {
           "name": "每月贊助",
+          "nameEn": "Monthly Donation",
           "aliases": [
             "每月贊助",
             "每月贊助月繳",
@@ -2616,6 +2725,7 @@
       "plans": [
         {
           "name": "Kobo Plus 電子書",
+          "nameEn": "Kobo Plus Read",
           "aliases": [
             "koboplus電子書",
             "koboplus電子書月繳",
@@ -2627,6 +2737,7 @@
         },
         {
           "name": "Kobo Plus 有聲書",
+          "nameEn": "Kobo Plus Listen",
           "aliases": [
             "koboplus有聲書",
             "koboplus有聲書月繳",
@@ -2638,6 +2749,7 @@
         },
         {
           "name": "Kobo Plus 電子書＋有聲書",
+          "nameEn": "Kobo Plus Read & Listen",
           "aliases": [
             "koboplus電子書＋有聲書",
             "koboplus電子書＋有聲書月繳",
@@ -2651,6 +2763,7 @@
     },
     {
       "name": "聯合報",
+      "nameEn": "United Daily News",
       "template": "聯合報",
       "category": "reading",
       "url": "https://vip.udn.com/vip/order",
@@ -2662,6 +2775,7 @@
       "plans": [
         {
           "name": "教育單頻道",
+          "nameEn": "Education Channel",
           "aliases": [
             "nt$70/月",
             "教育單頻道",
@@ -2673,6 +2787,7 @@
         },
         {
           "name": "全閱讀",
+          "nameEn": "All Access",
           "aliases": [
             "nt$90/月",
             "全閱讀",
@@ -2685,6 +2800,7 @@
         },
         {
           "name": "全閱讀",
+          "nameEn": "All Access",
           "aliases": [
             "nt$880/年",
             "全閱讀",
@@ -2697,6 +2813,7 @@
         },
         {
           "name": "全閱讀 Premium",
+          "nameEn": "All Access Premium",
           "aliases": [
             "nt$1290/年",
             "全閱讀premium",
@@ -2712,6 +2829,7 @@
     },
     {
       "name": "經濟日報",
+      "nameEn": "Economic Daily News",
       "template": "經濟日報",
       "category": "reading",
       "url": "https://money.udn.com/money/order?from=vip_landingpage",
@@ -2722,6 +2840,7 @@
       "plans": [
         {
           "name": "數位訂閱",
+          "nameEn": "Digital",
           "aliases": [
             "nt$290/月",
             "數位訂閱",
@@ -2733,6 +2852,7 @@
         },
         {
           "name": "數位訂閱",
+          "nameEn": "Digital",
           "aliases": [
             "nt$1990/年",
             "數位訂閱",
@@ -2744,6 +2864,7 @@
         },
         {
           "name": "聯經雙報",
+          "nameEn": "UDN + EDN Bundle",
           "aliases": [
             "nt$2790/年",
             "聯合報＋經濟日報",
@@ -2769,6 +2890,7 @@
       "plans": [
         {
           "name": "俱樂部會籍",
+          "nameEn": "Club Membership",
           "aliases": [
             "俱樂部會籍",
             "俱樂部會籍月繳"
@@ -2781,6 +2903,7 @@
     },
     {
       "name": "嘟嘟房",
+      "nameEn": "Dodohome",
       "template": "嘟嘟房",
       "category": "other",
       "url": "https://www.dodohome.com.tw/",
@@ -2791,6 +2914,7 @@
       "plans": [
         {
           "name": "停車月租",
+          "nameEn": "Monthly Parking",
           "aliases": [
             "停車月租",
             "停車月租月繳",
@@ -2814,6 +2938,7 @@
       "plans": [
         {
           "name": "基本",
+          "nameEn": "Basic",
           "aliases": [
             "nt$419/月",
             "基本",
@@ -2825,6 +2950,7 @@
         },
         {
           "name": "完整",
+          "nameEn": "Complete",
           "aliases": [
             "nt$559/月",
             "完整",
@@ -2836,6 +2962,7 @@
         },
         {
           "name": "完整尊爵",
+          "nameEn": "Complete Premium",
           "aliases": [
             "nt$609/月",
             "完整尊爵",
@@ -2847,6 +2974,7 @@
         },
         {
           "name": "基本",
+          "nameEn": "Basic",
           "aliases": [
             "nt$4068/年",
             "基本",
@@ -2871,6 +2999,7 @@
       "plans": [
         {
           "name": "會員",
+          "nameEn": "Membership",
           "aliases": [
             "appstore會員月繳",
             "nt$165/月",
