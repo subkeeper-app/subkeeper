@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2026-11-26",
+  "version": 7,
+  "updatedAt": "2026-11-27",
   "freeLimit": 3,
   "services": [
     {
@@ -152,6 +152,18 @@
           "cycle": "monthly"
         },
         {
+          "name": "Lite 家庭",
+          "nameEn": "Lite Family",
+          "aliases": [
+            "lite家庭",
+            "premiumlite家庭",
+            "nt$279/月"
+          ],
+          "price": 279,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
           "name": "學生",
           "nameEn": "Student",
           "aliases": [
@@ -249,6 +261,18 @@
           "price": 630,
           "currency": "TWD",
           "cycle": "monthly"
+        },
+        {
+          "name": "Lite 個人（App Store）",
+          "nameEn": "Lite (App Store)",
+          "aliases": [
+            "lite個人（appstore）",
+            "premiumlite",
+            "nt$160/月"
+          ],
+          "price": 160,
+          "currency": "TWD",
+          "cycle": "monthly"
         }
       ]
     },
@@ -295,13 +319,14 @@
           "cycle": "monthly"
         },
         {
-          "name": "影劇暢看（App Store）",
+          "name": "影劇館月租無限看（App Store）",
           "nameEn": "Unlimited (App Store)",
           "aliases": [
             "appstore影劇館月租無限看月繳",
             "nt$240/月",
             "影劇館月租無限看nt$240",
-            "影劇館月租無限看月繳appstore"
+            "影劇館月租無限看月繳appstore",
+            "影劇館月租無限看（appstore）"
           ],
           "price": 240,
           "currency": "TWD",
@@ -319,7 +344,7 @@
       ],
       "plans": [
         {
-          "name": "TV",
+          "name": "MyVideo TV",
           "aliases": [
             "myvideotv月訂",
             "myvideotv月訂nt$128",
@@ -328,14 +353,16 @@
             "myvideotv月訂（30天）",
             "nt$128/月",
             "tv",
-            "官網myvideotv月訂月繳"
+            "官網myvideotv月訂月繳",
+            "myvideotv"
           ],
           "price": 128,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "MyVideo TV"
         },
         {
-          "name": "豪華",
+          "name": "豪華月租",
           "nameEn": "Deluxe",
           "aliases": [
             "nt$250/月",
@@ -352,7 +379,7 @@
           "cycle": "monthly"
         },
         {
-          "name": "TV",
+          "name": "MyVideo TV",
           "aliases": [
             "myvideotv季訂",
             "myvideotv季訂nt$360",
@@ -361,14 +388,16 @@
             "myvideotv季訂（90天）",
             "nt$360/季",
             "tv",
-            "官網myvideotv季訂季繳"
+            "官網myvideotv季訂季繳",
+            "myvideotv"
           ],
           "price": 360,
           "currency": "TWD",
-          "cycle": "quarterly"
+          "cycle": "quarterly",
+          "nameEn": "MyVideo TV"
         },
         {
-          "name": "豪華",
+          "name": "豪華月租",
           "nameEn": "Deluxe",
           "aliases": [
             "nt$550/季",
@@ -378,14 +407,15 @@
             "豪華季訂nt$550",
             "豪華季訂季繳",
             "豪華季訂季繳官網",
-            "豪華季訂（90天）"
+            "豪華季訂（90天）",
+            "豪華月租"
           ],
           "price": 550,
           "currency": "TWD",
           "cycle": "quarterly"
         },
         {
-          "name": "TV",
+          "name": "MyVideo TV",
           "aliases": [
             "myvideotv年訂",
             "myvideotv年訂nt$1320",
@@ -394,11 +424,13 @@
             "myvideotv年訂（365天）",
             "nt$1320/年",
             "tv",
-            "官網myvideotv年訂年繳"
+            "官網myvideotv年訂年繳",
+            "myvideotv"
           ],
           "price": 1320,
           "currency": "TWD",
-          "cycle": "yearly"
+          "cycle": "yearly",
+          "nameEn": "MyVideo TV"
         },
         {
           "name": "返利黑卡",
@@ -417,25 +449,28 @@
           "cycle": "yearly"
         },
         {
-          "name": "TV（App Store）",
+          "name": "MyVideo TV（App Store）",
           "aliases": [
             "appstoremyvideotv月訂月繳",
             "myvideotv月訂nt$130",
             "myvideotv月訂月繳appstore",
-            "nt$130/月"
+            "nt$130/月",
+            "myvideotv（appstore）"
           ],
           "price": 130,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "MyVideo TV (App Store)"
         },
         {
-          "name": "豪華（App Store）",
+          "name": "豪華月租（App Store）",
           "nameEn": "Deluxe (App Store)",
           "aliases": [
             "appstore豪華年訂年繳",
             "nt$1790/年",
             "豪華年訂nt$1790",
-            "豪華年訂年繳appstore"
+            "豪華年訂年繳appstore",
+            "豪華月租（appstore）"
           ],
           "price": 1790,
           "currency": "TWD",
@@ -454,22 +489,7 @@
       ],
       "plans": [
         {
-          "name": "頻道限定",
-          "nameEn": "Channels Only",
-          "aliases": [
-            "nt$120/月",
-            "官網頻道限定月繳",
-            "頻道限定",
-            "頻道限定nt$120",
-            "頻道限定月繳",
-            "頻道限定月繳官網"
-          ],
-          "price": 120,
-          "currency": "TWD",
-          "cycle": "monthly"
-        },
-        {
-          "name": "標準",
+          "name": "標準訂閱",
           "nameEn": "Standard",
           "aliases": [
             "nt$250/月",
@@ -485,7 +505,22 @@
           "cycle": "monthly"
         },
         {
-          "name": "超值",
+          "name": "頻道限定",
+          "nameEn": "Channels Only",
+          "aliases": [
+            "nt$120/月",
+            "官網頻道限定月繳",
+            "頻道限定",
+            "頻道限定nt$120",
+            "頻道限定月繳",
+            "頻道限定月繳官網"
+          ],
+          "price": 120,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "超值共享",
           "nameEn": "Value",
           "aliases": [
             "nt$350/月",
@@ -501,26 +536,28 @@
           "cycle": "monthly"
         },
         {
-          "name": "標準（App Store）",
+          "name": "標準訂閱（App Store）",
           "nameEn": "Standard (App Store)",
           "aliases": [
             "appstore標準訂閱月繳",
             "nt$270/月",
             "標準訂閱nt$270",
-            "標準訂閱月繳appstore"
+            "標準訂閱月繳appstore",
+            "標準訂閱（appstore）"
           ],
           "price": 270,
           "currency": "TWD",
           "cycle": "monthly"
         },
         {
-          "name": "超值（App Store）",
+          "name": "超值共享（App Store）",
           "nameEn": "Value (App Store)",
           "aliases": [
             "appstore超值訂閱月付月繳",
             "nt$370/月",
             "超值訂閱月付nt$370",
-            "超值訂閱月付月繳appstore"
+            "超值訂閱月付月繳appstore",
+            "超值共享（appstore）"
           ],
           "price": 370,
           "currency": "TWD",
@@ -556,17 +593,27 @@
           "name": "電視運動館",
           "nameEn": "TV & Sports",
           "aliases": [
-            "nt$399/季",
             "官網電視運動館季繳",
             "電視運動館",
-            "電視運動館nt$399",
             "電視運動館季繳",
             "電視運動館季繳官網",
-            "電視運動館（90天自動續租優惠）"
+            "電視運動館（90天自動續租優惠）",
+            "nt$597/季"
           ],
-          "price": 399,
+          "price": 597,
           "currency": "TWD",
           "cycle": "quarterly"
+        },
+        {
+          "name": "電視運動館",
+          "nameEn": "TV & Sports",
+          "aliases": [
+            "電視運動館",
+            "nt$199/月"
+          ],
+          "price": 199,
+          "currency": "TWD",
+          "cycle": "monthly"
         }
       ]
     },
@@ -745,6 +792,39 @@
           "price": 630,
           "currency": "TWD",
           "cycle": "quarterly"
+        },
+        {
+          "name": "鑽石 VIP",
+          "nameEn": "Diamond VIP",
+          "aliases": [
+            "鑽石vip",
+            "nt$890/季"
+          ],
+          "price": 890,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "黃金 VIP",
+          "nameEn": "Gold VIP",
+          "aliases": [
+            "黃金vip",
+            "nt$2400/年"
+          ],
+          "price": 2400,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "鑽石 VIP",
+          "nameEn": "Diamond VIP",
+          "aliases": [
+            "鑽石vip",
+            "nt$3200/年"
+          ],
+          "price": 3200,
+          "currency": "TWD",
+          "cycle": "yearly"
         }
       ]
     },
@@ -801,7 +881,7 @@
       "name": "HBO Max",
       "template": "HBO Max",
       "category": "video",
-      "url": "https://www.hbomax.com/tw/en",
+      "url": "https://www.hbomax.com/tw/zh",
       "keywords": [
         "hbo max",
         "hbomax"
@@ -1064,6 +1144,17 @@
           "cycle": "monthly"
         },
         {
+          "name": "雙人",
+          "nameEn": "Duo",
+          "aliases": [
+            "雙人",
+            "nt$219/月"
+          ],
+          "price": 219,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
           "name": "家庭",
           "nameEn": "Family",
           "aliases": [
@@ -1110,7 +1201,7 @@
       "name": "ChatGPT",
       "template": "ChatGPT Plus",
       "category": "ai",
-      "url": "https://help.openai.com/zh-hant/articles/6950777-what-is-chatgpt-plus",
+      "url": "https://chatgpt.com/pricing",
       "keywords": [
         "chatgpt",
         "openai"
@@ -1185,7 +1276,8 @@
           ],
           "price": 270,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Go (App Store)"
         },
         {
           "name": "Plus（App Store）",
@@ -1197,7 +1289,8 @@
           ],
           "price": 690,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Plus (App Store)"
         },
         {
           "name": "Pro 100（App Store）",
@@ -1209,7 +1302,8 @@
           ],
           "price": 3300,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Pro 100 (App Store)"
         },
         {
           "name": "Pro 200（App Store）",
@@ -1221,7 +1315,8 @@
           ],
           "price": 6990,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Pro 200 (App Store)"
         },
         {
           "name": "Pro 500（App Store）",
@@ -1233,7 +1328,8 @@
           ],
           "price": 16500,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Pro 500 (App Store)"
         }
       ]
     },
@@ -1320,7 +1416,8 @@
           ],
           "price": 690,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Pro (App Store)"
         },
         {
           "name": "Max（App Store）",
@@ -1332,7 +1429,8 @@
           ],
           "price": 3990,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Max (App Store)"
         },
         {
           "name": "Ultra（App Store）",
@@ -1344,7 +1442,8 @@
           ],
           "price": 7990,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Ultra (App Store)"
         },
         {
           "name": "Pro（App Store）",
@@ -1356,7 +1455,8 @@
           ],
           "price": 6990,
           "currency": "TWD",
-          "cycle": "yearly"
+          "cycle": "yearly",
+          "nameEn": "Pro (App Store)"
         }
       ]
     },
@@ -1369,50 +1469,96 @@
         "gemini",
         "google ai plus",
         "google ai pro",
+        "google ai ultra",
         "googleai plus",
         "googleai pro"
       ],
       "plans": [
         {
-          "name": "Google AI Plus",
+          "name": "Google AI Plus 400 GB",
           "aliases": [
-            "aiplus",
             "googleaiplus",
-            "googleaiplus月繳",
-            "googleaiplus月繳官網",
-            "官網googleaiplus月繳",
-            "nt$165/月",
-            "googleaiplusnt$165"
+            "aiplus",
+            "400gb",
+            "googleaiplus(400gb)",
+            "nt$165/月"
           ],
           "price": 165,
           "currency": "TWD",
           "cycle": "monthly"
         },
         {
-          "name": "Google AI Pro",
+          "name": "Google AI Plus 400 GB",
           "aliases": [
-            "aipro",
+            "googleaiplus",
+            "aiplus",
+            "400gb",
+            "googleaiplus(400gb)",
+            "nt$1650/年"
+          ],
+          "price": 1650,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Google AI Plus 2 TB",
+          "aliases": [
+            "googleaiplus",
+            "aiplus",
+            "2tb",
+            "googleaiplus(2tb)",
+            "nt$330/月"
+          ],
+          "price": 330,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "Google AI Plus 2 TB",
+          "aliases": [
+            "googleaiplus",
+            "aiplus",
+            "2tb",
+            "googleaiplus(2tb)",
+            "nt$3300/年"
+          ],
+          "price": 3300,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "Google AI Pro 5 TB",
+          "aliases": [
             "googleaipro",
-            "googleaipront$650",
-            "googleaipro月繳",
-            "googleaipro月繳官網",
-            "googleaipro（5tb）",
-            "nt$650/月",
-            "官網googleaipro月繳"
+            "aipro",
+            "5tb",
+            "googleaipro(5tb)",
+            "nt$650/月"
           ],
           "price": 650,
           "currency": "TWD",
           "cycle": "monthly"
         },
         {
+          "name": "Google AI Pro 5 TB",
+          "aliases": [
+            "googleaipro",
+            "aipro",
+            "5tb",
+            "googleaipro(5tb)",
+            "nt$6500/年"
+          ],
+          "price": 6500,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
           "name": "Google AI Ultra",
           "aliases": [
-            "aiultra",
             "googleaiultra",
-            "googleaiultra月繳",
-            "nt$3300/月"
+            "aiultra"
           ],
-          "price": 3300,
+          "price": null,
           "currency": "TWD",
           "cycle": "monthly"
         }
@@ -1678,35 +1824,20 @@
           "name": "100 GB",
           "aliases": [
             "100gb",
-            "nt$65/月",
+            "basic(100gb)",
             "基本版100gb",
-            "基本版100gbnt$65",
-            "基本版100gb月繳",
-            "基本版100gb月繳官網",
-            "官網基本版100gb月繳"
+            "nt$65/月"
           ],
           "price": 65,
           "currency": "TWD",
           "cycle": "monthly"
         },
         {
-          "name": "200 GB（App Store）",
+          "name": "100 GB",
           "aliases": [
-            "200gbnt$90",
-            "200gb月繳appstore",
-            "appstore200gb月繳",
-            "nt$90/月"
-          ],
-          "price": 90,
-          "currency": "TWD",
-          "cycle": "monthly"
-        },
-        {
-          "name": "100 GB（App Store）",
-          "aliases": [
-            "100gbnt$650",
-            "100gb年繳appstore",
-            "appstore100gb年繳",
+            "100gb",
+            "basic(100gb)",
+            "基本版100gb",
             "nt$650/年"
           ],
           "price": 650,
@@ -1714,11 +1845,23 @@
           "cycle": "yearly"
         },
         {
-          "name": "200 GB（App Store）",
+          "name": "200 GB",
           "aliases": [
-            "200gbnt$900",
-            "200gb年繳appstore",
-            "appstore200gb年繳",
+            "200gb",
+            "standard(200gb)",
+            "標準版200gb",
+            "nt$90/月"
+          ],
+          "price": 90,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "200 GB",
+          "aliases": [
+            "200gb",
+            "standard(200gb)",
+            "標準版200gb",
             "nt$900/年"
           ],
           "price": 900,
@@ -1728,11 +1871,26 @@
         {
           "name": "2 TB（Google AI Plus）",
           "aliases": [
-            "2tb"
+            "2tb",
+            "googleaiplus(2tb)",
+            "nt$330/月"
           ],
           "price": 330,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "2 TB (Google AI Plus)"
+        },
+        {
+          "name": "2 TB（Google AI Plus）",
+          "aliases": [
+            "2tb",
+            "googleaiplus(2tb)",
+            "nt$3300/年"
+          ],
+          "price": 3300,
+          "currency": "TWD",
+          "cycle": "yearly",
+          "nameEn": "2 TB (Google AI Plus)"
         }
       ]
     },
@@ -1786,7 +1944,8 @@
           ],
           "price": 400,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "Plus (App Store)"
         },
         {
           "name": "Plus（App Store）",
@@ -1798,7 +1957,8 @@
           ],
           "price": 3990,
           "currency": "TWD",
-          "cycle": "yearly"
+          "cycle": "yearly",
+          "nameEn": "Plus (App Store)"
         }
       ]
     },
@@ -1883,6 +2043,30 @@
             "進階版premium年繳"
           ],
           "price": 6690,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "基本版",
+          "nameEn": "Basic",
+          "aliases": [
+            "基本版",
+            "basic",
+            "nt$60/月"
+          ],
+          "price": 60,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "基本版",
+          "nameEn": "Basic",
+          "aliases": [
+            "基本版",
+            "basic",
+            "nt$600/年"
+          ],
+          "price": 600,
           "currency": "TWD",
           "cycle": "yearly"
         }
@@ -2024,15 +2208,17 @@
           "cycle": "monthly"
         },
         {
-          "name": "moPro",
+          "name": "moPro 年繳（首年）",
           "aliases": [
             "mopro",
             "mopro年繳",
-            "nt$299/年"
+            "nt$299/年",
+            "mopro年繳（首年）"
           ],
           "price": 299,
           "currency": "TWD",
-          "cycle": "yearly"
+          "cycle": "yearly",
+          "nameEn": "moPro Annual (first year)"
         },
         {
           "name": "moPro VIP",
@@ -2059,7 +2245,7 @@
       ],
       "plans": [
         {
-          "name": "PRIMA 年費",
+          "name": "年費",
           "nameEn": "Annual",
           "aliases": [
             "prima年費",
@@ -2122,7 +2308,7 @@
             "pandapro",
             "pandapro月繳"
           ],
-          "price": 119,
+          "price": null,
           "currency": "TWD",
           "cycle": "monthly"
         },
@@ -2150,14 +2336,15 @@
       ],
       "plans": [
         {
-          "name": "Pro 個人版（年約月付）",
-          "nameEn": "Pro Individual (annual, billed monthly)",
+          "name": "Pro（年約月付）",
+          "nameEn": "Pro (annual, billed monthly)",
           "aliases": [
             "creativecloudpro個人版",
             "creativecloudpro個人版月繳",
             "creativecloudpro個人版（年約按月付，續訂）",
             "nt$2310/月",
-            "pro個人版（年約月付）"
+            "pro個人版（年約月付）",
+            "pro（年約月付）"
           ],
           "price": 2310,
           "currency": "TWD",
@@ -2254,6 +2441,17 @@
           "cycle": "monthly"
         },
         {
+          "name": "Pro",
+          "aliases": [
+            "pro",
+            "pro",
+            "nt$3600/年"
+          ],
+          "price": 3600,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
           "name": "商業版（每人）",
           "nameEn": "Business (per person)",
           "aliases": [
@@ -2270,13 +2468,14 @@
           "cycle": "monthly"
         },
         {
-          "name": "商業版（每人，App Store）",
-          "nameEn": "Business (per person, App Store)",
+          "name": "商業版（每人）",
+          "nameEn": "Business (per person)",
           "aliases": [
             "appstore商用版年繳",
             "nt$6300/年",
             "商用版nt$6300",
-            "商用版年繳appstore"
+            "商用版年繳appstore",
+            "商業版（每人）"
           ],
           "price": 6300,
           "currency": "TWD",
@@ -2304,6 +2503,17 @@
             "us$12/月"
           ],
           "price": 12,
+          "currency": "USD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "商業版（每人）",
+          "nameEn": "Business (per person)",
+          "aliases": [
+            "商業版（每人）",
+            "business"
+          ],
+          "price": 24,
           "currency": "USD",
           "cycle": "monthly"
         }
@@ -2538,7 +2748,7 @@
           "cycle": "monthly"
         },
         {
-          "name": "PC Game Pass",
+          "name": "PC 版",
           "aliases": [
             "nt$339/月",
             "pcgamepass",
@@ -2546,7 +2756,8 @@
           ],
           "price": 339,
           "currency": "TWD",
-          "cycle": "monthly"
+          "cycle": "monthly",
+          "nameEn": "PC"
         },
         {
           "name": "Premium",
@@ -2673,17 +2884,66 @@
       ],
       "plans": [
         {
-          "name": "數位訂閱",
-          "nameEn": "Digital",
+          "name": "數位訂閱月方案",
+          "nameEn": "Digital Monthly",
           "aliases": [
             "nt$263/月",
             "數位訂閱",
             "數位訂閱月繳",
-            "數位訂閱（半年方案期滿後續扣）"
+            "數位訂閱（半年方案期滿後續扣）",
+            "數位訂閱月方案",
+            "nt$300/月"
+          ],
+          "price": 300,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "數位訂閱年方案",
+          "nameEn": "Digital Annual",
+          "aliases": [
+            "數位訂閱年方案",
+            "nt$3100/年"
+          ],
+          "price": 3100,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "數位訂閱（App Store）",
+          "nameEn": "Digital (App Store)",
+          "aliases": [
+            "數位訂閱（appstore）",
+            "商業周刊一個月",
+            "nt$290/月"
           ],
           "price": 290,
           "currency": "TWD",
           "cycle": "monthly"
+        },
+        {
+          "name": "數位訂閱（App Store）",
+          "nameEn": "Digital (App Store)",
+          "aliases": [
+            "數位訂閱（appstore）",
+            "商業周刊三個月",
+            "nt$780/季"
+          ],
+          "price": 780,
+          "currency": "TWD",
+          "cycle": "quarterly"
+        },
+        {
+          "name": "數位訂閱（App Store）",
+          "nameEn": "Digital (App Store)",
+          "aliases": [
+            "數位訂閱（appstore）",
+            "商業周刊一年",
+            "nt$2990/年"
+          ],
+          "price": 2990,
+          "currency": "TWD",
+          "cycle": "yearly"
         }
       ]
     },
@@ -2699,12 +2959,13 @@
       ],
       "plans": [
         {
-          "name": "每月贊助",
+          "name": "每月定額贊助",
           "nameEn": "Monthly Donation",
           "aliases": [
             "每月贊助",
             "每月贊助月繳",
-            "每月贊助（自訂金額）"
+            "每月贊助（自訂金額）",
+            "每月定額贊助"
           ],
           "price": null,
           "currency": "TWD",
@@ -2724,36 +2985,39 @@
       ],
       "plans": [
         {
-          "name": "Kobo Plus 電子書",
-          "nameEn": "Kobo Plus Read",
+          "name": "Plus 暢讀（電子書）",
+          "nameEn": "Plus Read",
           "aliases": [
             "koboplus電子書",
             "koboplus電子書月繳",
-            "nt$199/月"
+            "nt$199/月",
+            "plus暢讀（電子書）"
           ],
           "price": 199,
           "currency": "TWD",
           "cycle": "monthly"
         },
         {
-          "name": "Kobo Plus 有聲書",
-          "nameEn": "Kobo Plus Listen",
+          "name": "Plus 暢聽（有聲書）",
+          "nameEn": "Plus Listen",
           "aliases": [
             "koboplus有聲書",
             "koboplus有聲書月繳",
-            "nt$199/月"
+            "nt$199/月",
+            "plus暢聽（有聲書）"
           ],
           "price": 199,
           "currency": "TWD",
           "cycle": "monthly"
         },
         {
-          "name": "Kobo Plus 電子書＋有聲書",
-          "nameEn": "Kobo Plus Read & Listen",
+          "name": "Plus 聽讀暢享",
+          "nameEn": "Plus Read & Listen",
           "aliases": [
             "koboplus電子書＋有聲書",
             "koboplus電子書＋有聲書月繳",
-            "nt$259/月"
+            "nt$259/月",
+            "plus聽讀暢享"
           ],
           "price": 259,
           "currency": "TWD",
@@ -2774,19 +3038,7 @@
       ],
       "plans": [
         {
-          "name": "教育單頻道",
-          "nameEn": "Education Channel",
-          "aliases": [
-            "nt$70/月",
-            "教育單頻道",
-            "教育單頻道月繳"
-          ],
-          "price": 70,
-          "currency": "TWD",
-          "cycle": "monthly"
-        },
-        {
-          "name": "全閱讀",
+          "name": "數位全閱讀",
           "nameEn": "All Access",
           "aliases": [
             "nt$90/月",
@@ -2799,7 +3051,19 @@
           "cycle": "monthly"
         },
         {
-          "name": "全閱讀",
+          "name": "教育單頻道",
+          "nameEn": "Education Channel",
+          "aliases": [
+            "nt$70/月",
+            "教育單頻道",
+            "教育單頻道月繳"
+          ],
+          "price": 70,
+          "currency": "TWD",
+          "cycle": "monthly"
+        },
+        {
+          "name": "數位全閱讀",
           "nameEn": "All Access",
           "aliases": [
             "nt$880/年",
@@ -2812,7 +3076,7 @@
           "cycle": "yearly"
         },
         {
-          "name": "全閱讀 Premium",
+          "name": "數位全閱讀 Premium",
           "nameEn": "All Access Premium",
           "aliases": [
             "nt$1290/年",
@@ -2863,14 +3127,15 @@
           "cycle": "yearly"
         },
         {
-          "name": "聯經雙報",
+          "name": "聯賣方案（聯合報＋經濟日報）",
           "nameEn": "UDN + EDN Bundle",
           "aliases": [
             "nt$2790/年",
             "聯合報＋經濟日報",
             "聯合報＋經濟日報年繳",
             "聯合報＋經濟日報（續訂）",
-            "聯經雙報"
+            "聯經雙報",
+            "聯賣方案（聯合報＋經濟日報）"
           ],
           "price": 2790,
           "currency": "TWD",
@@ -2984,6 +3249,28 @@
           "price": 4068,
           "currency": "TWD",
           "cycle": "yearly"
+        },
+        {
+          "name": "完整",
+          "nameEn": "Complete",
+          "aliases": [
+            "完整",
+            "nt$6228/年"
+          ],
+          "price": 6228,
+          "currency": "TWD",
+          "cycle": "yearly"
+        },
+        {
+          "name": "完整尊爵",
+          "nameEn": "Complete Premium",
+          "aliases": [
+            "完整尊爵",
+            "nt$8388/年"
+          ],
+          "price": 8388,
+          "currency": "TWD",
+          "cycle": "yearly"
         }
       ]
     },
@@ -2998,13 +3285,14 @@
       ],
       "plans": [
         {
-          "name": "會員",
-          "nameEn": "Membership",
+          "name": "月租方案",
+          "nameEn": "Monthly Plan",
           "aliases": [
             "appstore會員月繳",
             "nt$165/月",
             "會員nt$165",
-            "會員月繳appstore"
+            "會員月繳appstore",
+            "月租方案"
           ],
           "price": 165,
           "currency": "TWD",
